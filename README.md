@@ -17,3 +17,6 @@
 
 ## Glass With Propper Extrusion
 <img width="800" height="730" alt="image" src="https://github.com/user-attachments/assets/5975350d-7f7a-420c-8827-ad849db4a3bd" />
+
+# Reflection:
+While working with the shaders there wasnt much issue. The only shaders that gave problems were the Simple shadow with texture and tint where the shadow was inverted and the glass shader where the transparacy wasn't working. They are both fixed with the help of thinkering with them and with talking to my peers. I feel they can be really useful for working with games that need water and windows (a lot of them).
